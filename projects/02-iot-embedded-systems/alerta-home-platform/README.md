@@ -138,7 +138,7 @@ Product realization activities include:
 
 
 
-![alerta-home-iot-devices-summary](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\images\alerta-home-iot-devices-summary.png)
+![alerta-home-iot-devices-summary](../../../assets/images/alerta-home-iot-devices-summary.png)
 
 <br>
 
