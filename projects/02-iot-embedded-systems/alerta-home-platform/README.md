@@ -26,7 +26,7 @@ The principal engineering objectives of the Alerta Home platform include:
 
 <br>
 
-### ![layers](../../../assets/icons/\layers.svg) Technology Stack
+### ![layers](../../../assets/icons/layers.svg) Technology Stack
 
 | Engineering Area              | Technology                    |
 | ----------------------------- | ----------------------------- |
@@ -140,9 +140,7 @@ Product realization activities include:
 
 ![alerta-home-iot-devices-summary](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\images\alerta-home-iot-devices-summary.png)
 
-
-
-
+<br>
 
 ###  ![shield-check](../../../assets/icons/shield-check.svg) Source Code and Intellectual Property
 
