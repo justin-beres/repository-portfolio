@@ -1,9 +1,7 @@
 
 ## Engineering Projects
 
-A collection of engineering projects spanning connected products,
-software architecture, cloud infrastructure, healthcare technology,
-and computational analytics.
+Projects including connected products, software architecture, cloud infrastructure, healthcare technology, and computational analytics.
 
 
 
@@ -21,9 +19,7 @@ and computational analytics.
 </p>
 
 
-Ambient IoT platform integrating electronic hardware, embedded firmware,
-wireless communications, cloud infrastructure, and remote homecare
-applications.
+Ambient IoT platform integrating electronic hardware, embedded firmware, wireless communications, cloud infrastructure, and remote homecare applications.
 
 [View project case study](projects/02-iot-embedded-systems/alerta-home-platform/README.md)
 
@@ -41,8 +37,7 @@ applications.
 </p>
 
 
-Reusable Python authentication package integrating Firebase
-Authentication with Streamlit applications through Clean Architecture.
+Reusable Python authentication package integrating Firebase Authentication with Streamlit applications through Clean Architecture.
 
 [View project case study](projects/03-cloud-infrastructure/firebase-authentication-package/README.md)
 
@@ -60,8 +55,7 @@ Authentication with Streamlit applications through Clean Architecture.
 </p>
 
 
-Operational monitoring application for assessing the connectivity
-and health status of deployed IoT devices.
+Operational monitoring application for assessing the connectivity and health status of deployed IoT devices.
 
 [View project case study](projects/03-cloud-infrastructure/device-connectivity-health-status/README.md)
 
@@ -79,8 +73,7 @@ and health status of deployed IoT devices.
 </p>
 
 
-Data-driven engineering application for generating and managing
-UML architecture diagrams.
+Data-driven engineering application for generating and managing UML architecture diagrams.
 
 [View project case study](projects/01-software-architecture/uml-architecture-diagrams/README.md)
 
@@ -98,8 +91,7 @@ UML architecture diagrams.
 </p>
 
 
-Clinical workflow applications supporting remote therapeutic monitoring
-(RTM), provider review, and treatment management.
+Clinical workflow applications supporting remote therapeutic monitoring (RTM), provider review, and treatment management.
 
 [View project case study](projects/04-healthcare-technology/homecare-clinical-workflows/README.md)
 
@@ -117,8 +109,7 @@ Clinical workflow applications supporting remote therapeutic monitoring
 </p>
 
 
-Computational modeling application for evaluating commercial channel
-economics, resource utilization, and financial outcomes.
+Computational modeling application for evaluating commercial channel economics, resource utilization, and financial outcomes.
 
 [View project case study](projects/05-analytics-decision-support/channel-analytics/README.md)
 
@@ -136,8 +127,7 @@ economics, resource utilization, and financial outcomes.
 </p>
 
 
-Reusable engineering toolkit for repository auditing, architecture
-documentation, verification, and controlled documentation workflows.
+Reusable engineering toolkit for repository auditing, architecture documentation, verification, and controlled documentation workflows.
 
 [View project case study](projects/01-software-architecture/repository-documentation-toolkit/README.md)
 
@@ -155,8 +145,7 @@ documentation, verification, and controlled documentation workflows.
 </p>
 
 
-Analytical application transforming raw IoT sensor events into activity
-episodes, occupancy measures, and behavioral insights.
+Analytical application transforming raw IoT sensor events into activity episodes, occupancy measures, and behavioral insights.
 
 [View project case study](projects/05-analytics-decision-support/sensor-episode-analytics/README.md)
 
