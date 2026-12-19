@@ -136,7 +136,7 @@ Product realization activities include:
 
 ![alerta-home-iot-platform-overview](../../../assets/images/alerta-home-iot-platform-overview.png)
 
-
+<br>
 
 ![alerta-home-iot-devices-summary](../../../assets/images/alerta-home-iot-devices-summary.png)
 
