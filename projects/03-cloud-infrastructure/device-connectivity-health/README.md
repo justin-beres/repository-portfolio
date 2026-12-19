@@ -224,7 +224,7 @@ Proprietary implementation details, production configuration information, authen
 
 ###  ![accreditation](../../../assets/icons/user-round-pen.svg) Accreditation
 
-This program was designed and developed by Justin Beres to address the operational requirements of monitoring deployed Alerta Home IoT devices.
+This program was designed and developed by Justin Beres to address the operational requirements of monitoring deployed Alerta Home IoT devices, which included this scope.
 
 - Definition of application requirements, administrative workflows, application architecture, component boundaries, application use cases, and infrastructure integration.
 - Implementation of the Streamlit administrative interface and integration of authentication and application-specific authorization.
