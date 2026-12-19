@@ -181,8 +181,6 @@ Engineering considerations include wireless coverage, device power consumption, 
 
 ### ![factory](../../../assets/icons/factory.svg) Product Realization
 
-
-
 The Alerta Home platform encompasses the development and realization of connected electronic products, extending beyond software implementation to physical product design, embedded electronics, manufacturing, and commercial deployment.
 
 Product realization activities include:

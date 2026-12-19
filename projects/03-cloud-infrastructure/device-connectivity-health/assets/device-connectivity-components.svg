@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+    <defs>
+        <marker id="arrowhead" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+            <path d="M0,0 L8,4 L0,8 Z" fill="#64748B" />
+        </marker>
+    </defs>
+    <rect x="0" y="0" width="800" height="420" fill="#FFFFFF" />
+    <text x="400" y="22" fill="#183153" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" dominant-baseline="middle">Device Connectivity &amp; Health Status</text>
+    <rect x="20" y="45" width="760" height="95" rx="6" fill="#F1F5F9" stroke="#64748B" stroke-width="1" />
+    <text x="400.0" y="63" fill="#183153" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle">Presentation Layer</text>
+    <rect x="40" y="80" width="220" height="40" rx="4" fill="#183153" />
+    <text x="150.0" y="100.0" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle">Streamlit UI</text>
+    <rect x="290" y="80" width="220" height="40" rx="4" fill="#183153" />
+    <text x="400.0" y="100.0" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle">Authentication Guard</text>
+    <rect x="540" y="80" width="220" height="40" rx="4" fill="#183153" />
+    <text x="650.0" y="100.0" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle">Presenter</text>
+    <rect x="20" y="165" width="760" height="95" rx="6" fill="#F1F5F9" stroke="#64748B" stroke-width="1" />
+    <text x="400.0" y="183" fill="#183153" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle">Application Layer</text>
+    <rect x="40" y="200" width="345" height="40" rx="4" fill="#3572A5" />
+    <text x="212.5" y="220.0" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle">Sensing Administration</text>
+    <rect x="415" y="200" width="345" height="40" rx="4" fill="#3572A5" />
+    <text x="587.5" y="220.0" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle">Live Sensor Status</text>
+    <rect x="20" y="285" width="760" height="95" rx="6" fill="#F1F5F9" stroke="#64748B" stroke-width="1" />
+    <text x="400.0" y="303" fill="#183153" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle">Infrastructure Layer</text>
+    <rect x="40" y="320" width="220" height="40" rx="4" fill="#475569" />
+    <text x="150.0" y="340.0" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle">Google Sheets Adapter</text>
+    <rect x="290" y="320" width="220" height="40" rx="4" fill="#475569" />
+    <text x="400.0" y="340.0" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle">Firebase RTDB Adapter</text>
+    <rect x="540" y="320" width="220" height="40" rx="4" fill="#475569" />
+    <text x="650.0" y="340.0" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle">AWS AppSync Adapter</text>
+    <line x1="400" y1="140" x2="400" y2="165" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrowhead)" />
+    <line x1="400" y1="260" x2="400" y2="285" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrowhead)" />
+</svg>
