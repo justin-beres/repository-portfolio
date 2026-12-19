@@ -20,7 +20,6 @@ My professional experience combines executive leadership, engineering management
     <img src="https://img.shields.io/badge/Software%20Architecture-183153?style=for-the-badge" alt="Software Architecture" height="28">
 </p>
 
-<br>
 
 #### Industries
 
@@ -39,7 +38,7 @@ My professional experience combines executive leadership, engineering management
         alt="Automotive" height="28">
 </p>
 
-<br>
+
 
 #### Technologies
 
