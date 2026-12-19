@@ -69,9 +69,6 @@
 
 ### ![summary](../../../assets/icons/summary.svg) Project Overview
 
-
-### ![summary](../../../assets/icons/summary.svg) Project Overview
-
 Alerta Home is an ambient IoT platform designed to provide visibility into the daily activities of older adults through unobtrusive environmental sensing, without relying on cameras, microphones, or wearable devices.
 
 The platform integrates embedded sensing devices, wireless communications, an IoT gateway, cloud infrastructure, a caregiver mobile application, and a practitioner-facing web analytics application.
