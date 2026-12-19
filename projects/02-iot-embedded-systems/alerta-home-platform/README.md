@@ -132,7 +132,7 @@ Product realization activities include:
 
 <br>
 
-### ![network](../../../assets/icons/network.svg) System Diagrams
+### ![network](../../../assets/icons/diagram-flow-horizontal.svg) System Diagrams
 
 ![alerta-home-iot-platform-overview](../../../assets/images/alerta-home-iot-platform-overview.png)
 
