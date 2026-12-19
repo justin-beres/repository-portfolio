@@ -1,5 +1,74 @@
 ## Alerta Home Platform
 
+<p align="left">
+    <img src="https://img.shields.io/badge/Electronic%20Hardware-183153?style=for-the-badge"
+        alt="Electronic Hardware" height="28">
+    <img src="https://img.shields.io/badge/PCB%20Design-475569?style=for-the-badge"
+        alt="PCB Design" height="28">
+    <img src="https://img.shields.io/badge/Sensors-475569?style=for-the-badge"
+        alt="Sensors" height="28">
+    <img src="https://img.shields.io/badge/Low--Power%20Electronics-475569?style=for-the-badge"
+        alt="Low-Power Electronics" height="28">
+</p>
+
+<p align="left">
+    <img src="https://img.shields.io/badge/Embedded%20Systems-183153?style=for-the-badge"
+        alt="Embedded Systems" height="28">
+    <img src="https://img.shields.io/badge/RP2040-475569?style=for-the-badge"
+        alt="RP2040" height="28">
+    <img src="https://img.shields.io/badge/MicroPython-475569?style=for-the-badge"
+        alt="MicroPython" height="28">
+    <img src="https://img.shields.io/badge/C%2B%2B-475569?style=for-the-badge"
+        alt="C++" height="28">
+</p>
+
+<p align="left">
+    <img src="https://img.shields.io/badge/Wireless%20Communications-183153?style=for-the-badge"
+        alt="Wireless Communications" height="28">
+    <img src="https://img.shields.io/badge/Digi%20XBee-475569?style=for-the-badge"
+        alt="Digi XBee" height="28">
+    <img src="https://img.shields.io/badge/Sub--GHz%20RF-475569?style=for-the-badge"
+        alt="Sub-GHz RF" height="28">
+    <img src="https://img.shields.io/badge/Cellular-475569?style=for-the-badge"
+        alt="Cellular" height="28">
+    <img src="https://img.shields.io/badge/MQTT--SN-475569?style=for-the-badge"
+        alt="MQTT-SN" height="28">
+</p>
+
+<p align="left">
+    <img src="https://img.shields.io/badge/Cloud%20Infrastructure-183153?style=for-the-badge"
+        alt="Cloud Infrastructure" height="28">
+    <img src="https://img.shields.io/badge/AWS-475569?style=for-the-badge"
+        alt="AWS" height="28">
+    <img src="https://img.shields.io/badge/Google%20Cloud-475569?style=for-the-badge"
+        alt="Google Cloud" height="28">
+    <img src="https://img.shields.io/badge/Firebase-475569?style=for-the-badge"
+        alt="Firebase" height="28">
+</p>
+
+<p align="left">
+    <img src="https://img.shields.io/badge/Client%20Applications-183153?style=for-the-badge"
+        alt="Client Applications" height="28">
+    <img src="https://img.shields.io/badge/Qt-475569?style=for-the-badge"
+        alt="Qt" height="28">
+    <img src="https://img.shields.io/badge/Streamlit-475569?style=for-the-badge"
+        alt="Streamlit" height="28">
+</p>
+
+<p align="left">
+    <img src="https://img.shields.io/badge/Data%20Analytics-183153?style=for-the-badge"
+        alt="Data Analytics" height="28">
+    <img src="https://img.shields.io/badge/Python-475569?style=for-the-badge"
+        alt="Python" height="28">
+    <img src="https://img.shields.io/badge/Pandas-475569?style=for-the-badge"
+        alt="Pandas" height="28">
+</p>
+
+
+<br>
+
+### ![summary](../../../assets/icons/summary.svg) Project Overview
+
 
 ### ![summary](../../../assets/icons/summary.svg) Project Overview
 
