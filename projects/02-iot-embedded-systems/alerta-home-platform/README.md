@@ -1,7 +1,7 @@
 ## Alerta Home Platform
 
 
-### ![summary](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\icons\summary.svg) Project Overview
+### ![summary](../../../assets/icons/summary.svg) Project Overview
 
 Alerta Home is an ambient IoT platform designed to provide visibility into the daily activities of older adults through unobtrusive environmental sensing, without relying on cameras, microphones, or wearable devices.
 
@@ -11,7 +11,7 @@ The project encompasses multidisciplinary engineering, including electronic hard
 
 <br>
 
-### ![target](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\icons\target.svg) Engineering Objectives
+### ![target](../../../assets/icons/target.svg) Engineering Objectives
 
 The principal engineering objectives of the Alerta Home platform include:
 
@@ -26,7 +26,7 @@ The principal engineering objectives of the Alerta Home platform include:
 
 <br>
 
-### ![layers](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\icons\layers.svg) Technology Stack
+### ![layers](../../../assets/icons/\layers.svg) Technology Stack
 
 | Engineering Area              | Technology                    |
 | ----------------------------- | ----------------------------- |
@@ -45,7 +45,7 @@ The principal engineering objectives of the Alerta Home platform include:
 
 <br>
 
-### ![pencil-line](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\icons\pencil-line.svg) Engineering Notes
+### ![pencil-line](../../../assets/icons/pencil-line.svg) Engineering Notes
 
 ##### Separation of Sensor Communications and Internet Connectivity
 
@@ -59,17 +59,17 @@ Engineering considerations include wireless coverage, device power consumption, 
 
 <br>
 
-### ![folder-dot](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\icons\folder-dot.svg) Engineering Subsystems
+### ![folder-dot](../../../assets/icons/folder-dot.svg) Engineering Subsystems
 
 
-![cpu](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\icons\cpu.svg) **Sensor Device Firmware**
+![cpu](../../../assets/icons/cpu.svg) **Sensor Device Firmware**
 
 - Sensor event detection and local wireless communication.
 - Proprietary implementation
 
 <br>
 
-![wedge](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\icons\router.svg) **Gateway Controller Firmware**
+![wedge](../../../assets/icons/router.svg) **Gateway Controller Firmware**
 
 - Device integration and gateway control.
 - Proprietary implementation
@@ -77,7 +77,7 @@ Engineering considerations include wireless coverage, device power consumption, 
 
 <br>
 
-![firmware](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\icons\cpu.svg) **Cellular Communications Firmware**
+![firmware](../../../assets/icons/cpu.svg) **Cellular Communications Firmware**
 
 - Wide-area connectivity and cloud communication.
 - Proprietary implementation
@@ -85,35 +85,35 @@ Engineering considerations include wireless coverage, device power consumption, 
 
 <br>
 
-![middleware](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\icons\cloud.svg) **Cloud Middleware**
+![middleware](../../../assets/icons/cloud.svg) **Cloud Middleware**
 
 - Device communication, event processing and backend integration.
 - Proprietary implementation
 
 <br>
 
-![mobile](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\icons\smartphone.svg) **Caregiver Mobile Application**
+![mobile](../../../assets/icons/smartphone.svg) **Caregiver Mobile Application**
 
 - Presentation of activity information to caregivers.
 - Proprietary implementation
 
 <br>
 
-![analytics](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\icons\chart-no-axes-combined.svg) **Sensor Analytics Applications**
+![analytics](../../../assets/icons/chart-no-axes-combined.svg) **Sensor Analytics Applications**
 
 - Transformation of sensor events into structured activity information.
 - Proprietary implementation
 
 <br>
 
-![clinical](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\icons\clipboard-list.svg) **Clinical Workflow Applications**
+![clinical](../../../assets/icons/clipboard-list.svg) **Clinical Workflow Applications**
 
 - Practitioner-facing monitoring and clinical workflow development.
 - Proprietary implementation
 
 <br>
 
-### ![factory](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\icons\factory.svg) Product Realization
+### ![factory](../../../assets/icons/factory.svg) Product Realization
 
 
 
@@ -132,7 +132,7 @@ Product realization activities include:
 
 <br>
 
-### ![network](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\icons\network.svg) System Diagrams
+### ![network](../../../assets/icons/network.svg) System Diagrams
 
 ![alerta-home-iot-platform-overview](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\images\alerta-home-iot-platform-overview.png)
 
@@ -144,7 +144,7 @@ Product realization activities include:
 
 
 
-###  ![shield-check](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\icons\shield-check.svg) Source Code and Intellectual Property
+###  ![shield-check](../../../assets/icons/shield-check.svg) Source Code and Intellectual Property
 
 The Alerta Home platform is a proprietary commercial product developed by Justin Beres, Allazo Electronics, Inc., and Alerta Family, Inc.
 
