@@ -1,5 +1,5 @@
 
-### Engineering Projects
+## Engineering Projects
 
 A collection of engineering projects spanning connected products,
 software architecture, cloud infrastructure, healthcare technology,
@@ -7,7 +7,7 @@ and computational analytics.
 
 
 
-#### Alerta Home Platform
+### Alerta Home Platform
 
 <p align="left">
     <img src="https://img.shields.io/badge/IoT-183153?style=for-the-badge"
@@ -29,7 +29,7 @@ applications.
 
 <br>
 
-#### Firebase Authentication Package
+### Firebase Authentication Package
 
 <p align="left">
     <img src="https://img.shields.io/badge/Identity%20%26%20Access-183153?style=for-the-badge"
