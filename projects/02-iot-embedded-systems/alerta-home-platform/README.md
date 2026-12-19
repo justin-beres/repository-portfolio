@@ -134,7 +134,7 @@ Product realization activities include:
 
 ### ![network](../../../assets/icons/network.svg) System Diagrams
 
-![alerta-home-iot-platform-overview](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\assets\images\alerta-home-iot-platform-overview.png)
+![alerta-home-iot-platform-overview](../../../assets/images/alerta-home-iot-platform-overview.png)
 
 
 
