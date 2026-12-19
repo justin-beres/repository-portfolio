@@ -226,12 +226,8 @@ Proprietary implementation details, production configuration information, authen
 
 This program was designed and developed by Justin Beres to address the operational requirements of monitoring deployed Alerta Home IoT devices.
 
-- Definition of application requirements and administrative workflows.
-- Design of the application architecture and component boundaries.
-- Development of application use cases and infrastructure integration.
-- Implementation of the Streamlit administrative interface.
-- Integration of authentication and application-specific authorization.
-- Repository refactoring and software maintainability improvements.
+- Definition of application requirements, administrative workflows, application architecture, component boundaries, application use cases, and infrastructure integration.
+- Implementation of the Streamlit administrative interface and integration of authentication and application-specific authorization.
 - Development of UML architecture diagrams and engineering documentation.
 
 <br>
