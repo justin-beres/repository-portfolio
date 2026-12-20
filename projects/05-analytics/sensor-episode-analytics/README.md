@@ -173,37 +173,23 @@ The December 2026 documentation review was based on static source inspection. Ap
 
 The following application screenshots illustrate the current analytical workflows, including sensor-event summaries, temporal trends, episode interval analysis, reporting-window timelines, and data-quality diagnostics. These capabilities represent the current development baseline and will continue to evolve as additional analytical methods and sensor types are incorporated.
 
-
-
 **Dataset Overview**
 
 ![analytics-overview](./assets/analytics-overview.png)
 
-
-
 **Trends**
 
-![trends](.\assets\analytics-trends.png)
+![trends](./assets/analytics-trends.png)
 
 **Episodes Timeline**
 
 ![episodes-timeline](./assets/analytics-episodes.png)
 
-
-
 ![analytics-intervals](./assets/analytics-intervals.png)
-
-
-
-
 
 **Data Quality**
 
 ![analytics-data-quality](./assets/analytics-data-quality.png)
-
-
-
-
 
 <br>
 
