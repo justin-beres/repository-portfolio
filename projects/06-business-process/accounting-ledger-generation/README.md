@@ -271,7 +271,7 @@ The following simplified diagram illustrates the principal accounting workflows,
 
 The diagram represents the conceptual relationships between workflows rather than a mandatory execution sequence.
 
-<img src="C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\projects\06-business-process\accounting-ledger-generation\assets\Screenshot 2026-12-19 174511.png" alt="Screenshot 2026-12-19 174511" style="zoom:125%;" />
+![transaction-workflow](./assets/transaction-workflow.png)
 
 <br>
 
@@ -281,7 +281,7 @@ The system context diagram illustrates the relationship between the accounting o
 
 The diagram emphasizes the separation between internal accounting preparation and operator-managed integration with QuickBooks.
 
-![system-context](.\assets\system-context.png)
+![system-context](./assets/system-context.png)
 
 *Application boundaries and external data integration.*
 
@@ -322,13 +322,13 @@ Representative demonstration views include:
 
 Review of normalized financial transactions, accounting classifications, and unresolved transaction exceptions.
 
-<img src="C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\projects\06-business-process\accounting-ledger-generation\assets\select-account.png" alt="select-account" style="zoom:80%;" />
+![select](./assets/select-account.png)
 
 **Accounting Ledger and Journal Preparation**
 
 Review of prepared canonical ledger records and double-entry accounting transactions before persistence or export.
 
-<img src="C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\projects\06-business-process\accounting-ledger-generation\assets\je-prep.png" alt="je-prep" style="zoom:80%;" />
+![je](./assets/je-prep.png)
 
 **Accounting Reconciliation**
 
