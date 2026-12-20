@@ -93,6 +93,8 @@ Data-driven engineering application for generating and managing UML architecture
 
 Clinical workflow applications supporting remote therapeutic monitoring (RTM), provider review, and treatment management.
 
+Project Status: Active Development
+
 [View project case study](projects/04-healthcare-technology/homecare-clinical-workflows/README.md)
 
 <br>
@@ -133,24 +135,26 @@ Reusable engineering toolkit for repository auditing, architecture documentation
 
 <br>
 
-### Sensor Episode Analytics
+### Alerta Analytics
 
 <p align="left">
-    <img src="https://img.shields.io/badge/IoT%20Data%20Analytics-183153?style=for-the-badge"
-        alt="IoT Data Analytics" height="28">
+    <img src="https://img.shields.io/badge/IoT%20Analytics-183153?style=for-the-badge"
+        alt="IoT Analytics" height="28">
     <img src="https://img.shields.io/badge/Time%20Series-183153?style=for-the-badge"
         alt="Time Series" height="28">
-    <img src="https://img.shields.io/badge/Data%20Engineering-183153?style=for-the-badge"
-        alt="Data Engineering" height="28">
+    <img src="https://img.shields.io/badge/Statistics-183153?style=for-the-badge"
+        alt="Statistics" height="28">
+    <img src="https://img.shields.io/badge/Data%20Visualization-183153?style=for-the-badge" alt="Data Visualization" height="28">
 </p>
 
 
-Analytical application transforming raw IoT sensor events into activity episodes, occupancy measures, and behavioral insights.
+Python-based analytical application transforming ambient IoT sensor events into structured temporal intervals, episode diagnostics, statistical summaries, and interactive visualizations.
+
+Project Status: Active Development
 
 [View project case study](projects/05-analytics-decision-support/sensor-episode-analytics/README.md)
 
 <br>
-
 
 
 
