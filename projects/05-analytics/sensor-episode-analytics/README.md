@@ -183,28 +183,21 @@ The following application screenshots illustrate the current analytical workflow
 
 **Trends**
 
-
 ![trends](./assets/analytics-trends.png)
+
+
 
 **Episodes Timeline**
 
-![et](./assets/analytics-episodes.png)
-
-
+![episodes-timeline](./assets/analytics-episodes.png)
 
 ![analytics-intervals](./assets/analytics-intervals.png)
-
-
 
 
 
 **Data Quality**
 
 ![analytics-data-quality](./assets/analytics-data-quality.png)
-
-
-
-
 
 <br>
 
