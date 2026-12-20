@@ -192,7 +192,7 @@ The following simplified architecture diagram illustrates the principal componen
 
 The architecture emphasizes dependency inversion, separation of responsibilities, explicit configuration injection, and the boundary between authentication and application-specific authorization.
 
-<img src="./assets/auth-arch-diagram.png" alt="auth-arch-diagram" style="zoom:125%;" />
+![auth-arch-diagram](./assets/auth-arch-diagram.svg)
 
 <br>
 
@@ -202,7 +202,7 @@ The following UML deployment diagram illustrates an example deployment of a Stre
 
 The deployment environment includes the client web browser, Streamlit Community Cloud, GitHub source repository, and external Firebase Authentication service.
 
-![deployment-diagram](.\assets\deployment-diagram.png)
+![deployment-diagram](./assets/deployment-diagram.png)
 
 <br>
 
