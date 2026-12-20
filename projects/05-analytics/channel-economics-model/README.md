@@ -42,7 +42,7 @@
 
 ### ![summary](../../../assets/icons/summary.svg) Project Overview
 
-Channel Analytics & Partner Economics is an interactive Python application designed to evaluate the operational capacity and commercial economics of delivering Remote Therapeutic Monitoring (RTM) services through channel partners and patient care assistants (PCAs).
+Channel Partner Analytics is an interactive Python application designed to evaluate the operational capacity and commercial economics of delivering Remote Therapeutic Monitoring (RTM) services through channel partners and patient care assistants (PCAs).
 
 The application combines configurable business assumptions, probabilistic workload simulation, financial calculations, and interactive scenario comparisons. It estimates patient-service capacity and modeled collections and compares fixed fees, percentage-based allocations, and combined payment arrangements.
 
@@ -210,27 +210,23 @@ The application presents configurable model inputs, operational capacity estimat
 
 
 
-![inputs-03](./assets/inputs-03.png)
+![inputs-03](./assets/inputs-01.png)
 
 
 
-![outputs-01](./assets/outputs-01.png)
+![outputs-01](./assets/inputs-02.png)
 
 
 
-![outputs-02](./assets/outputs-02.png)
+![outputs-02](./assets/inputs-03.png)
+
+
 
 
 
 **Results**
 
-
-
-![inputs-02](./assets/inputs-02.png)
-
-
-
-
+![inputs-02](./assets/outputs-01.png)
 
 <br>
 
@@ -249,8 +245,6 @@ This program was designed and developed by Justin Beres to support quantitative 
 
 - Translation of operational and commercial requirements into configurable analytical models.
 - Design and implementation of capacity-constrained Monte Carlo simulation workflows, modeled service, collection and payment allocation calculations, comparative scenario analysis and statistical summaries,  layered application architecture, request/result models and presentation workflows, and interactive analytical interfaces and engineering documentation.
-
-<!-- Confirm personal contribution statements before publication. -->
 
 <br>
 
