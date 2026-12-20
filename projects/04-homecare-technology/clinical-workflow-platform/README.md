@@ -231,11 +231,11 @@ Automated test definitions exist, and a bounded preliminary successor workflow h
 
 ### ![monitor](../../../assets/icons/monitor.svg) Application Demonstration
 
+TBD. 
+
 Representative demonstration views for this project include treatment planning, monitoring targets and observations, provider review, RTM evidence recording, and monthly evidence reconciliation.
 
-<!-- Insert approved synthetic-data screenshots of available workflows here. Clearly identify development-only screens. -->
-
-Public demonstrations must exclude actual patient, provider, tenant and operational data, credentials and service identifiers.
+![dashboard-01](./assets/dashboard-01.png)
 
 <br>
 
@@ -244,6 +244,8 @@ Public demonstrations must exclude actual patient, provider, tenant and operatio
 This portfolio case study describes the engineering objectives, architecture and development status of Alerta Clinical Workflow. It does not distribute implementation source code, operational configuration or clinical records.
 
 It is the property of Justin Beres.
+
+
 
 
 ### ![user-round](../../../assets/icons/user-round-pen.svg) Accreditations
