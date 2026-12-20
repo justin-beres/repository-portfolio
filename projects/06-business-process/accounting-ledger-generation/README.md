@@ -271,7 +271,7 @@ The following simplified diagram illustrates the principal accounting workflows,
 
 The diagram represents the conceptual relationships between workflows rather than a mandatory execution sequence.
 
-![aaaa](./assets/Screenshot 2026-12-19 174511.png)
+![workflow](./assets/transaction-workflow.png)
 
 <br>
 
@@ -281,7 +281,7 @@ The system context diagram illustrates the relationship between the accounting o
 
 The diagram emphasizes the separation between internal accounting preparation and operator-managed integration with QuickBooks.
 
-![system-context](.\assets\system-context.png)
+![system-context](./assets/system-context.png)
 
 *Application boundaries and external data integration.*
 
