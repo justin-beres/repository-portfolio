@@ -41,7 +41,7 @@ The principal engineering objectives of the Accounting Ledger & Reconciliation a
 
 <br>
 
-###  Business Process
+###  ![briefcase-business](../../../assets/icons/briefcase-business.svg) Business Process
 
 The application supports a collection of related accounting workflows that transform source financial records into structured accounting transactions and facilitate subsequent reconciliation.
 
