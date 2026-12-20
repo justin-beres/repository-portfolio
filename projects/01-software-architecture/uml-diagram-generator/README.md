@@ -3,8 +3,7 @@
 *UML Diagram Generator*
 
 <p align="left">
-    <img src="https://img.shields.io/badge/License-MIT-475569?style=for-the-badge&amp;labelColor=183153"
-        alt="MIT License" height="28">
+    <img src="https://img.shields.io/badge/License-MIT-475569?style=for-the-badge&amp;labelColor=183153" alt="MIT License" height="28">
 </p>
 
 <p align="left">
@@ -38,7 +37,11 @@
     <img src="https://img.shields.io/badge/Regression%20Testing-475569?style=for-the-badge" alt="Regression Testing" height="28">
 </p>
 
-*Project status: Active development — Deployment, Component, and constrained Activity diagram generation. Documentation snapshot: December 2026.*
+*Project status: Active development*
+- Deployment, Component, and constrained Activity diagram generation.
+- Documentation snapshot: December 2026.*
+
+<br>
 
 ### ![summary](../../../assets/icons/summary.svg) Project Overview
 
