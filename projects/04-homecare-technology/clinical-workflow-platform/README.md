@@ -239,27 +239,21 @@ Public demonstrations must exclude actual patient, provider, tenant and operatio
 
 <br>
 
-### ![user-round](../../../assets/icons/user-round-pen.svg) Accreditations
-
-I designed and developed Alerta Clinical Workflow to translate remote therapeutic monitoring and homecare operational requirements into structured software workflows.
-
-My engineering contributions include:
-
-- Clinical and administrative workflow analysis and domain modeling.
-- Design of treatment planning, monitoring and review concepts.
-- Development of application use cases, authorization policies and repository contracts.
-- Design of evidence lifecycle, traceability and monthly reconciliation mechanisms.
-- Development of Streamlit interfaces and external service integration adapters.
-- Development of engineering documentation and UML architecture models.
-
-<!-- Confirm personal contribution statements before publication. -->
-
-<br>
-
 ### ![shield-check](../../../assets/icons/shield-check.svg) Source Code and Intellectual Property
 
 This portfolio case study describes the engineering objectives, architecture and development status of Alerta Clinical Workflow. It does not distribute implementation source code, operational configuration or clinical records.
 
-<!-- Confirm repository visibility, copyright ownership, licensing and approved public disclosure before publication. -->
+It is the property of Justin Beres.
+
+
+### ![user-round](../../../assets/icons/user-round-pen.svg) Accreditations
+
+This program was designed and developed by Justin Beres to translate remote therapeutic monitoring and homecare operational requirements into structured software workflows.  It includes:
+
+- Clinical and administrative workflow analysis and domain modeling.
+- Design of treatment planning, monitoring and review concepts and evidence lifecycle, traceability and monthly reconciliation mechanisms.
+- Development of application use cases, authorization policies and repository contracts, the Streamlit interfaces and external service integration adapters, and the engineering documentation and UML architecture models.
+
+<br>
 
 [Return to Engineering Portfolio](../../../README.md)
