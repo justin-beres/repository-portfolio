@@ -35,7 +35,8 @@
     <img src="https://img.shields.io/badge/Interactive%20Dashboards-475569?style=for-the-badge" alt="Interactive Dashboards" height="28">
 </p>
 
-*Project status: Implemented analytical workflows; independent model validation and hosted deployment verification pending.*
+*Project status: Implemented analytical workflows*
+*- independent model validation and hosted deployment verification pending.*
 
 <br>
 

@@ -25,9 +25,9 @@
 </p>
 
 
-*Project status: Active development — mattress-pad sensor event and episode analytics. *
-
-*Documentation snapshot: December 2026.*
+*Project status: Active development*
+*- mattress-pad sensor event and episode analytics*
+*- Documentation snapshot: December 2026*
 
 <br>
 
