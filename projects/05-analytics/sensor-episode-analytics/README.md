@@ -157,7 +157,7 @@ Future development will evaluate sensor-specific interpretation strategies, shar
 
 The following conceptual diagram summarizes the current analytical data path rather than formal source-code dependencies or a production deployment.
 
-![architecture](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\projects\05-analytics\sensor-episode-analytics\assets\architecture.png)
+![architecture](.\assets\architecture.png)
 
 <br>
 
@@ -177,21 +177,21 @@ The following application screenshots illustrate the current analytical workflow
 
 **Dataset Overview**
 
-![analytics-overview](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\projects\05-analytics\sensor-episode-analytics\assets\analytics-overview.png)
+![analytics-overview](.\assets\analytics-overview.png)
 
 
 
 **Trends**
 
-<img src="C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\projects\05-analytics\sensor-episode-analytics\assets\analytics-trends.png" alt="analytics-trends" style="zoom:70%;" />
+![trends](".\assets\analytics-trends.png")
 
 **Episodes Timeline**
 
-<img src="C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\projects\05-analytics\sensor-episode-analytics\assets\analytics-episodes.png" alt="analytics-episodes" style="zoom:68%;" />
+![episodes-timeline](".\assets\analytics-episodes.png")
 
 
 
-![analytics-intervals](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\projects\05-analytics\sensor-episode-analytics\assets\analytics-intervals.png)
+![analytics-intervals](.\assets\analytics-intervals.png)
 
 
 
@@ -199,7 +199,7 @@ The following application screenshots illustrate the current analytical workflow
 
 **Data Quality**
 
-![analytics-data-quality](C:\Users\jbere\Documents\Python\misc\repo-management\gh-repo-portfolio\repository-portfolio\projects\05-analytics\sensor-episode-analytics\assets\analytics-data-quality.png)
+![analytics-data-quality](.\assets\analytics-data-quality.png)
 
 
 
