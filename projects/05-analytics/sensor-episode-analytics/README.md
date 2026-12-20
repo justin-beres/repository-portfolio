@@ -157,7 +157,7 @@ Future development will evaluate sensor-specific interpretation strategies, shar
 
 The following conceptual diagram summarizes the current analytical data path rather than formal source-code dependencies or a production deployment.
 
-![architecture](.\assets\architecture.png)
+![architecture](./assets/architecture.png)
 
 <br>
 
@@ -177,21 +177,21 @@ The following application screenshots illustrate the current analytical workflow
 
 **Dataset Overview**
 
-![analytics-overview](.\assets\analytics-overview.png)
+![analytics-overview](./assets/analytics-overview.png)
 
 
 
 **Trends**
 
-![trends](".\assets\analytics-trends.png")
+![trends](.\assets\analytics-trends.png)
 
 **Episodes Timeline**
 
-![episodes-timeline](".\assets\analytics-episodes.png")
+![episodes-timeline](./assets/analytics-episodes.png)
 
 
 
-![analytics-intervals](.\assets\analytics-intervals.png)
+![analytics-intervals](./assets/analytics-intervals.png)
 
 
 
@@ -199,7 +199,7 @@ The following application screenshots illustrate the current analytical workflow
 
 **Data Quality**
 
-![analytics-data-quality](.\assets\analytics-data-quality.png)
+![analytics-data-quality](./assets/analytics-data-quality.png)
 
 
 
