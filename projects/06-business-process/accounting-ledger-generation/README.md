@@ -113,6 +113,8 @@ Individual workflows address transaction acquisition, normalization, accounting 
 
 This separation supports operator oversight and independent execution of accounting activities.
 
+
+
 **Canonical Data Representation**
 
 Financial institutions employ different transaction formats, descriptions, and classification conventions.
@@ -120,6 +122,8 @@ Financial institutions employ different transaction formats, descriptions, and c
 The application separates source-specific data acquisition from normalized and canonical transaction representations.
 
 This approach reduces the dependency of downstream accounting workflows on individual financial institution formats.
+
+
 
 **Reference-Driven Transaction Classification**
 
@@ -129,11 +133,15 @@ This design supports the separation of accounting classification information fro
 
 Unresolved mappings and invalid transactions are surfaced for operator review rather than silently accepted.
 
+
+
 **Transaction Identity and Traceability**
 
 The application distinguishes source transaction occurrences, normalized transaction identities, canonical ledger identities, and reconciliation confirmation identities.
 
 These identity mechanisms support traceability across transaction processing stages and assist in identifying previously processed accounting records.
+
+
 
 **Double-Entry Accounting**
 
@@ -141,11 +149,15 @@ The accounting workflow transforms eligible canonical transactions into journal 
 
 Validation and consistency checks are incorporated into accounting preparation before prepared records are made available for persistence or export.
 
+
+
 **Operator-Controlled Persistence**
 
 Accounting preparation and persistence are distinct operations within selected workflows.
 
 The application supports reviewing prepared accounting records and associated exceptions before explicitly requesting persistence.
+
+
 
 **Reconciliation and Durable Confirmations**
 
@@ -155,6 +167,8 @@ A candidate transaction match does not automatically establish a confirmed recon
 
 Explicit confirmation and reversal operations support the maintenance of reconciliation evidence and review history.
 
+
+
 **External Accounting System Integration**
 
 The application integrates with QuickBooks through file-based exchange.
@@ -162,6 +176,8 @@ The application integrates with QuickBooks through file-based exchange.
 Journal entries are prepared for IIF export, while transaction-detail CSV reports provide inputs for comparison and reconciliation.
 
 The application does not require direct QuickBooks API integration for these workflows.
+
+
 
 **Modular Software Architecture**
 
@@ -324,11 +340,15 @@ Review of normalized financial transactions, accounting classifications, and unr
 
 ![select](./assets/select-account.png)
 
+<br>
+
 **Accounting Ledger and Journal Preparation**
 
 Review of prepared canonical ledger records and double-entry accounting transactions before persistence or export.
 
 ![je](./assets/je-prep.png)
+
+<br>
 
 **Accounting Reconciliation**
 
