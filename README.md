@@ -21,7 +21,7 @@ Projects including connected products, software architecture, cloud infrastructu
 
 Ambient IoT platform integrating electronic hardware, embedded firmware, wireless communications, cloud infrastructure, and remote homecare applications.
 
-[View project case study](projects/02-iot-embedded-systems/alerta-home-platform/README.md)
+[Go To Project](projects/02-iot-embedded-systems/alerta-home-platform/README.md)
 
 <br>
 
@@ -39,7 +39,7 @@ Ambient IoT platform integrating electronic hardware, embedded firmware, wireles
 
 Reusable Python authentication package integrating Firebase Authentication with Streamlit applications through Clean Architecture.
 
-[View project case study](projects/01-software-architecture/firebase-authentication-service/README.md)
+[Go To Project](projects/01-software-architecture/firebase-authentication-service/README.md)
 
 <br>
 
@@ -57,7 +57,7 @@ Reusable Python authentication package integrating Firebase Authentication with 
 
 Operational monitoring application for assessing the connectivity and health status of deployed IoT devices.
 
-[View project case study](projects/03-cloud-infrastructure/device-connectivity-health/README.md)
+[Go To Project](projects/03-cloud-infrastructure/device-connectivity-health/README.md)
 
 <br>
 
@@ -75,7 +75,7 @@ Operational monitoring application for assessing the connectivity and health sta
 
 Data-driven engineering application for generating and managing UML architecture diagrams.
 
-[View project case study](projects/01-software-architecture/uml-diagram-generator/README.md)
+[Go To Project](projects/01-software-architecture/uml-diagram-generator/README.md)
 
 <br>
 
@@ -95,7 +95,7 @@ Clinical workflow applications supporting remote therapeutic monitoring (RTM), p
 
 Project Status: Active Development
 
-[View project case study](projects/04-homecare-technology/clinical-workflow-platform/README.md)
+[Go To Project](projects/04-homecare-technology/clinical-workflow-platform/README.md)
 
 <br>
 
@@ -113,7 +113,7 @@ Project Status: Active Development
 
 Computational modeling application for evaluating commercial channel economics, resource utilization, and financial outcomes.
 
-[View project case study](projects/05-analytics/channel-economics-model/README.md)
+[Go To Project](projects/05-analytics/channel-economics-model/README.md)
 
 <br>
 
@@ -133,7 +133,7 @@ Computational modeling application for evaluating commercial channel economics, 
 
 Reusable engineering toolkit for repository auditing, architecture documentation, verification, and controlled documentation workflows.
 
-[View project case study](projects/01-software-architecture/repository-documentation-toolkit/README.md)
+[Go To Project](projects/01-software-architecture/repository-documentation-toolkit/README.md)
 
 -->
 
@@ -156,7 +156,7 @@ Python-based analytical application transforming ambient IoT sensor events into 
 
 Project Status: Active Development
 
-[View project case study](projects/05-analytics/sensor-episode-analytics/README.md)
+[Go To Project](projects/05-analytics/sensor-episode-analytics/README.md)
 
 <br>
 
